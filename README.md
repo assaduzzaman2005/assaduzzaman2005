@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/assaduzzaman2005">
-    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=19&duration=3200&pause=900&color=2B59E8&center=true&vCenter=true&width=720&lines=Building+AI-Powered+Web+Apps+%26+Deterministic+Systems;Open+to+Internships+%26+Junior+AI+%2F+Full-Stack+Roles;Passionate+About+Open-Source+Collaboration+%26+Hackathons" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=19&duration=3200&pause=900&color=2B59E8&center=true&vCenter=true&width=720&lines=Building+AI-Powered+Web+Apps+%26+Multi-Modal+Pipelines;Training+Models+%26+Chaining+Open-Source+AI+(Text+%7C+Image+%7C+Audio+%7C+Video);Open+to+Internships%2C+Junior+AI+%2F+Web+Roles+%26+Open-Source" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,11 +21,33 @@
 
 ### About Me
 
-I am pursuing **Computer Science & Engineering (CSE)** at **Northern University Bangladesh**, focusing on **Full-Stack Web Development** and **Applied AI Engineering**. I enjoy building practical, verifiable software—from browser-native OCR and graph-based financial forensics to computer vision web apps—and I actively participate in hackathons and open-source collaboration.
+I am pursuing **Computer Science & Engineering (CSE)** at **Northern University Bangladesh**, focusing on **Full-Stack Web Development** and **Applied AI Engineering**. Beyond building web apps, I specialize in **training AI models** and **chaining multiple open-source AI models together** across **text, image, audio, and video** workflows to ship practical, end-to-end products.
 
 - **Currently Building:** [NexusProof](https://nexus-proof.vercel.app/) — a FinSphere AI / FraudShield hackathon project for deterministic document forensics, 9-language OCR, and interactive relationship mapping.
+- **Model Training & Multi-Modal AI:** Experience training and integrating computer vision, OCR, speech/audio, and video-processing pipelines using **Python, Google Colab, Kaggle, and Google Cloud**.
 - **Looking For:** Internships, Junior AI / Full-Stack Developer roles, and meaningful open-source collaborations.
-- **Strengths:** Turning complex AI & data workflows into clean, reliable web products using modern AI engineering tools.
+
+---
+
+### How I Chain Open-Source AI Models & Train Pipelines
+
+```mermaid
+flowchart LR
+  IN["Inputs: Text · PDF · Image · Audio · Video"] --> PREP["Preprocess & Train (Python · Colab · Kaggle)"]
+  PREP --> MOD1["Vision & OCR Models (CNN · MobileNetV2 · Tesseract)"]
+  PREP --> MOD2["Audio & Video Pipelines (Speech · TTS · FFmpeg)"]
+  PREP --> MOD3["Text & Graph Logic (NLP · Deterministic Rules)"]
+  MOD1 --> ORCH["Model Chaining & Orchestration Layer"]
+  MOD2 --> ORCH
+  MOD3 --> ORCH
+  ORCH --> APP["Full-Stack Web Apps (Next.js · React · FastAPI · Vercel)"]
+```
+
+| Capability | What I Build |
+| :--- | :--- |
+| **Multi-Modal Model Chaining** | Connecting open-source vision, OCR, audio/speech, and video tools into unified automated workflows. |
+| **Model Training & CV** | Training, evaluating, and deploying deep learning & regression models on **Kaggle** and **Google Colab**. |
+| **Full-Stack Delivery** | Wrapping AI pipelines into fast, responsive **React / Next.js / Node.js / FastAPI** web applications. |
 
 ---
 
