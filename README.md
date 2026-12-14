@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1A3A,50:13245F,100:2B59E8&height=190&section=header&text=Assaduzzaman%20Akash&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CSE%20Student%20%7C%20Full-Stack%20Web%20%26%20AI%20Engineer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Assaduzzaman Akash Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1A3A,100:2B59E8&height=170&section=header&text=Assaduzzaman%20Akash&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Assaduzzaman Akash Banner" />
 </div>
 
 <div align="center">
